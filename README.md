@@ -142,7 +142,6 @@ cpp-utility-toolkit/
 ```text
 ==========================================
           C++ UTILITY TOOLKIT
-                 v2.0
 ==========================================
   1. Temperature Converter
   2. Unit Converter
