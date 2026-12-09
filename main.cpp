@@ -16,7 +16,7 @@ using namespace std;
 using namespace chrono;
 
 // ==========================================
-// C++ UTILITY TOOLKIT v2.0
+// C++ UTILITY TOOLKIT v1.0
 // ==========================================
 
 const string APP_NAME = "C++ UTILITY TOOLKIT";
@@ -592,7 +592,6 @@ void mainMenu() {
     cout << "\n";
     cout << "==========================================\n";
     cout << "          " << APP_NAME << "\n";
-    cout << "                 v" << VERSION << "\n";
     cout << "==========================================\n";
 
     cout << "  1. Temperature Converter\n";
