@@ -568,7 +568,6 @@ void about() {
     header("ABOUT THIS APPLICATION");
 
     cout << APP_NAME << "\n";
-    cout << "Version: " << VERSION << "\n";
     cout << "Language: C++\n";
     cout << "Standard: C++17\n\n";
 
